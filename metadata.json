@@ -1,0 +1,6 @@
+{
+  "name": "Text to Speech",
+  "description": "A high-fidelity Text-to-Speech synthesizer featuring customized voice presets, speed tuning, pitch adjustments, phrase favorites, and history tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
